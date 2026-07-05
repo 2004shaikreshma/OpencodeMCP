@@ -1,0 +1,16 @@
+# Gradle
+.gradle/
+build/
+
+# Node
+node_modules/
+
+# Playwright
+playwright-report/
+test-results/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
